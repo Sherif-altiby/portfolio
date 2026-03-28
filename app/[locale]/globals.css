@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Brand Colors */
+    --brand-primary: #5700ff;
+    --brand-secondary: #00d1ff;
+
+    /* Backgrounds */
+    --bg-main: #0a0a0b;
+    --bg-card: #161618;
+    --bg-accent: #1e1e21;
+
+    /* Typography */
+    --text-main: #f4f4f5;
+    --text-muted: #a1a1aa;
+    --text-inverse: #ffffff;
+
+    /* Accents & Borders */
+    --border-color: #27272a;
+    --glow-color: rgba(87, 0, 255, 0.3);
+
+    /* Spacing & Radii */
+    --radius-md: 0.75rem;
+    --radius-lg: 1.25rem;
+
+    --logo-size: 3rem;
+    --logo-animation-speed: 3s;
+  }
+}
+
+@layer utilities {
+  .balance {
+    text-wrap: balance;
+  }
+
+  .text-outline {
+    -webkit-text-stroke: 1px var(--brand-primary);
+    color: transparent;
+  }
+
+  .text-outline-hover:hover {
+    -webkit-text-stroke: 1px transparent;
+    color: var(--brand-primary);
+  }
+
+  
+}
+
+@keyframes pulse-slow {
+  0%,
+  100% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.main-section {
+  @apply py-10 h-screen bg-(--bg-main) px-6 md:px-12 border-t border-(--border-color)
+}
+
+.ctm-center {
+  @apply absolute left-1/2 top-1/2 -translate-x-1/2  -translate-y-[60%]
+}

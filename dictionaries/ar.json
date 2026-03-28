@@ -1,0 +1,62 @@
+{
+  "Navbar": {
+    "logo": "S",
+    "brandName": "Altiby",
+    "cv": "Resume",
+    "lang": "AR"
+  },
+  "Hero": {
+    "topLabel": "Frontend Developer",
+    "firstName": "Sherif",
+    "lastName": "Altiby",
+    "description": "Building high-performance interfaces with a focus on modern motion.",
+    "status": "System.Active",
+    "location" : "Cairo, EG"
+  },
+  "About": {
+    "title": "The Philosophy",
+    "mainText": "I bridge the gap between complex engineering and fluid user experiences. My goal is to build digital products that are not just functional, but memorable.",
+    "stats": {
+      "clean": "Clean Code",
+      "performance": "Performance",
+      "motion": "Fluid Motion"
+    },
+    "desc": {
+      "clean": "Writing scalable, maintainable TypeScript & React architectures.",
+      "performance": "Optimizing for speed, SEO, and 100/100 Lighthouse scores.",
+      "motion": "Using GSAP to add the 'soul' to the interface."
+    }
+  },
+  "Projects": {
+    "label": "Selected Works",
+    "view": "View Case Study",
+    "items": {
+      "food": {
+        "title": "Delivro App",
+        "type": "Food Delivery • Next.js"
+      },
+      "ecommerce": {
+        "title": "Aura Market",
+        "type": "E-commerce • TypeScript"
+      }
+    }
+  },
+  "Skills": {
+    "label": "Technical Stack",
+    "title": "Engineered for Performance",
+    "categories": {
+      "core": "Core Languages",
+      "web": "Frameworks",
+      "state": "State & Data",
+      "api": "Architecture",
+      "tools": "Development",
+      "motion": "Animation"
+    }
+  },
+ "Footer": {
+    "touch": "Connect",
+    "availability": "Available for projects",
+    "location": "Cairo, EG",
+    "copy": "Built by Altiby"
+  }
+}
